@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\User",
+    "\\User\\User.Api",
+    "\\User\\User.Api\\Controllers",
+    "\\User\\User.Api\\Repository",
+    "\\User\\User.Api\\Repository\\Repo",
+    "\\User\\User.Api\\Services",
+    "\\User\\User.Api\\Services\\Interface",
+    "\\User\\User.Api\\Services\\Service",
+    "\\User\\User.Api\\Swagger"
+  ],
+  "SelectedNode": "\\User\\User.Api",
+  "PreviewInSolutionExplorer": false
+}
